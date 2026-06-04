@@ -1,15 +1,15 @@
 [versions]
 androidx-lifecycle = "2.10.0"
 composeHotReload = "1.1.1"
-composeMultiplatform = "1.10.3"
-kotlin = "2.3.21"
+composeMultiplatform = "1.11.1"
+kotlin = "2.4.0"
 kotlinx-coroutines = "1.11.0"
 kotlinx-serialization = "1.11.0"
-material3 = "1.11.0-alpha07"
+material3 = "1.12.0-alpha01"
 navigation = "2.9.2"
 composables-icons = "2.2.1"
 materialKolor = "4.1.1"
-spotless = "8.4.0"
+spotless = "8.6.0"
 
 [libraries]
 kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
